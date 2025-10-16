@@ -1,0 +1,44 @@
+body{
+    background: linear-gradient(to right, 
+    rgb(117, 7, 84),
+    rgb(219, 13, 133), 
+    rgb(219, 13, 133), 
+    rgb(117, 7, 84));
+    
+    color: white;
+    text-align: center;
+    font-size: 24px;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+
+}
+
+a:hover{
+    background-color: rgb(170, 24, 24);
+    padding: 4px 0;
+    border-radius: 8px;
+}
+
+.mapa iframe{
+    width: 300px;
+    height: 300px;
+    border: solid 1px white;
+    border-radius: 8px;
+}
+
+.video iframe{
+    width: 300px;
+    height: 300px;
+    border: solid 1px white;
+    border-radius: 8px;
+}
+
+.foto1 img, .foto2 img{
+    width: 300px;
+    height: 300px;
+    border: solid 1px white;
+    border-radius: 8px;
+}
